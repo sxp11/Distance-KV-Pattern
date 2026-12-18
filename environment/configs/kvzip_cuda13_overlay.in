@@ -1,0 +1,9 @@
+# KVzip CUDA 13 compatibility overlay; install torch and flash-attn separately.
+transformers==4.51.3
+datasets==3.6.0
+packaging==25.0
+ninja==1.11.1.4
+pandas==2.2.3
+numpy==1.26.4
+einops==0.8.2
+tqdm==4.67.1

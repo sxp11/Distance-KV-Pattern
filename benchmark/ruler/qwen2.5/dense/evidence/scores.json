@@ -1,0 +1,202 @@
+{
+  "sha256_verified": true,
+  "tasks": 78,
+  "samples": 39000,
+  "by_length": [
+    {
+      "length": 4096,
+      "samples": 6500,
+      "task_mean": 91.6376923076923,
+      "group_mean": 91.59458333333333,
+      "scores": {
+        "cwe": 99.16,
+        "fwe": 78.2,
+        "niah_multikey_1": 99.6,
+        "niah_multikey_2": 96.4,
+        "niah_multikey_3": 83.8,
+        "niah_multiquery": 99.95,
+        "niah_multivalue": 90.9,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 99.4,
+        "qa_1": 84.8,
+        "qa_2": 60.0,
+        "vt": 99.08
+      }
+    },
+    {
+      "length": 8192,
+      "samples": 6500,
+      "task_mean": 89.11769230769231,
+      "group_mean": 89.34541666666667,
+      "scores": {
+        "cwe": 96.2,
+        "fwe": 79.87,
+        "niah_multikey_1": 99.0,
+        "niah_multikey_2": 93.6,
+        "niah_multikey_3": 75.6,
+        "niah_multiquery": 99.15,
+        "niah_multivalue": 88.35,
+        "niah_single_1": 100.0,
+        "niah_single_2": 99.8,
+        "niah_single_3": 98.8,
+        "qa_1": 74.8,
+        "qa_2": 57.0,
+        "vt": 96.36
+      }
+    },
+    {
+      "length": 16384,
+      "samples": 6500,
+      "task_mean": 87.89307692307692,
+      "group_mean": 88.33458333333333,
+      "scores": {
+        "cwe": 89.62,
+        "fwe": 90.93,
+        "niah_multikey_1": 98.4,
+        "niah_multikey_2": 90.2,
+        "niah_multikey_3": 66.6,
+        "niah_multiquery": 97.85,
+        "niah_multivalue": 82.85,
+        "niah_single_1": 100.0,
+        "niah_single_2": 99.6,
+        "niah_single_3": 99.8,
+        "qa_1": 76.2,
+        "qa_2": 56.2,
+        "vt": 94.36
+      }
+    },
+    {
+      "length": 32768,
+      "samples": 6500,
+      "task_mean": 84.94,
+      "group_mean": 84.24833333333333,
+      "scores": {
+        "cwe": 78.0,
+        "fwe": 80.47,
+        "niah_multikey_1": 98.6,
+        "niah_multikey_2": 92.4,
+        "niah_multikey_3": 58.8,
+        "niah_multiquery": 98.25,
+        "niah_multivalue": 80.3,
+        "niah_single_1": 100.0,
+        "niah_single_2": 99.8,
+        "niah_single_3": 99.6,
+        "qa_1": 71.6,
+        "qa_2": 56.6,
+        "vt": 89.8
+      }
+    },
+    {
+      "length": 65536,
+      "samples": 6500,
+      "task_mean": 80.57461538461538,
+      "group_mean": 80.31708333333333,
+      "scores": {
+        "cwe": 59.0,
+        "fwe": 84.0,
+        "niah_multikey_1": 98.2,
+        "niah_multikey_2": 83.0,
+        "niah_multikey_3": 39.4,
+        "niah_multiquery": 98.15,
+        "niah_multivalue": 78.6,
+        "niah_single_1": 100.0,
+        "niah_single_2": 99.6,
+        "niah_single_3": 99.0,
+        "qa_1": 69.8,
+        "qa_2": 47.8,
+        "vt": 90.92
+      }
+    },
+    {
+      "length": 131072,
+      "samples": 6500,
+      "task_mean": 67.17384615384616,
+      "group_mean": 66.66583333333334,
+      "scores": {
+        "cwe": 37.26,
+        "fwe": 59.2,
+        "niah_multikey_1": 92.4,
+        "niah_multikey_2": 49.0,
+        "niah_multikey_3": 12.6,
+        "niah_multiquery": 85.75,
+        "niah_multivalue": 74.85,
+        "niah_single_1": 99.8,
+        "niah_single_2": 98.6,
+        "niah_single_3": 85.8,
+        "qa_1": 58.4,
+        "qa_2": 37.2,
+        "vt": 82.4
+      }
+    }
+  ],
+  "run_settings": {
+    "protocol": "qwen25_ruler_dense_verified_yarn_v1",
+    "packages": {
+      "torch": "2.11.0",
+      "transformers": "4.45.0",
+      "flash-attn": "2.8.3+cu.13.0.torch.2.11",
+      "tokenizers": "0.20.1",
+      "safetensors": "0.8.0"
+    },
+    "yarn": {
+      "factor": 4.0,
+      "original_max_position_embeddings": 32768,
+      "type": "yarn"
+    },
+    "lengths": [
+      131072,
+      65536,
+      32768,
+      16384,
+      8192,
+      4096
+    ],
+    "tasks": [
+      "niah_single_1",
+      "niah_single_2",
+      "niah_single_3",
+      "niah_multikey_1",
+      "niah_multikey_2",
+      "niah_multikey_3",
+      "niah_multivalue",
+      "niah_multiquery",
+      "vt",
+      "cwe",
+      "fwe",
+      "qa_1",
+      "qa_2"
+    ],
+    "budgets": {
+      "niah_single_1": 128,
+      "niah_single_2": 128,
+      "niah_single_3": 128,
+      "niah_multikey_1": 128,
+      "niah_multikey_2": 128,
+      "niah_multikey_3": 128,
+      "niah_multivalue": 128,
+      "niah_multiquery": 128,
+      "vt": 30,
+      "cwe": 120,
+      "fwe": 50,
+      "qa_1": 32,
+      "qa_2": 32
+    },
+    "model_files": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028"
+    }
+  },
+  "environment": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.45.0",
+    "flash_attn": "2.8.3",
+    "cuda": "13.0",
+    "gpu": "NVIDIA A800 80GB PCIe"
+  },
+  "historical_runner_sha256": "e5efeba359630018e44b0adfcd5cd7ab732c3a9818c3f31db7a3bdf146c1d030",
+  "publication_runner_sha256": "e2e377037a81981063fdf8eef5da553cefd7b4018f19a3816fcbcba888e5a2cf",
+  "source_note": "Scored from the completed 39000-sample frozen-input rerun. Published runner changes only paths, input preparation and launcher configuration; model inference and scoring logic are preserved."
+}

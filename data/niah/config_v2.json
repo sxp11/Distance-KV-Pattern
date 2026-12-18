@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "dataset_id": "niah_position_multi_needle_v2",
+  "model_id": "Meta-Llama-3.1-8B-Instruct",
+  "tokenizer_path": "models/Meta-Llama-3.1-8B-Instruct",
+  "source": {
+    "name": "NVIDIA RULER niah_multiquery",
+    "repository": "https://github.com/NVIDIA/RULER.git",
+    "revision": "c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a"
+  },
+  "master_seed": 20260912,
+  "context_lengths": [
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    98304,
+    131072
+  ],
+  "needle_depth_percents": [
+    5,
+    15,
+    25,
+    35,
+    45,
+    55,
+    65,
+    75,
+    85,
+    95
+  ],
+  "position_groups": [
+    [
+      5,
+      25,
+      45,
+      65,
+      85
+    ],
+    [
+      15,
+      35,
+      55,
+      75,
+      95
+    ]
+  ],
+  "replicates_per_cell": 5,
+  "needles_per_sample": 5,
+  "max_new_tokens": 64,
+  "haystack_sentence": "The grass is green. The sky is blue. The sun is yellow. Here we go. There and back again.",
+  "needle_template": "One of the special magic numbers for {key} is: {value}.",
+  "prompt_template": "Five special magic numbers are hidden within the following text. Make sure to memorize them. I will quiz you about the numbers afterwards.\n{context}\nWhat are the special magic numbers for {query}? Return the five numbers separated by commas. The special magic numbers are",
+  "query_prefix": "What are the special magic numbers",
+  "key_adjectives": [
+    "amber",
+    "brisk",
+    "cobalt",
+    "dappled",
+    "ember",
+    "frosted",
+    "golden",
+    "hollow",
+    "ivory",
+    "jade"
+  ],
+  "key_nouns": [
+    "badger",
+    "crane",
+    "falcon",
+    "heron",
+    "kestrel",
+    "lynx",
+    "otter",
+    "raven",
+    "sparrow",
+    "wren"
+  ],
+  "value_digits": 7,
+  "depth_tolerance_percent": 0.75
+}

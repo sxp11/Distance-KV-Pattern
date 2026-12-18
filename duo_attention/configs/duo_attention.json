@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "method_id": "duo_attention",
+  "upstream": {
+    "repository": "https://github.com/mit-han-lab/duo-attention",
+    "commit": "fe93c314ae87306ef6629dc16713250b4718ffe7",
+    "block_sparse_attention": {
+      "repository": "https://github.com/mit-han-lab/Block-Sparse-Attention",
+      "commit": "49d6c39e4dc0303442cda3bb758b3925d4399c49",
+      "path": "dependencies/Block-Sparse-Attention"
+    }
+  },
+  "official_search_training_window": {
+    "sink_size": 128,
+    "recent_size": 256,
+    "source": "upstream scripts/train.sh"
+  },
+  "official_evaluation_deployment_window": {
+    "sink_size": 64,
+    "recent_size": 256,
+    "source": "upstream README.md and scripts/niah.sh"
+  },
+  "official_patterns": {
+    "llama31_8b_128k": {
+      "source_model_name": "Meta-Llama-3.1-8B-Instruct",
+      "relative_path": "attn_patterns/Meta-Llama-3.1-8B-Instruct/lr=0.02-reg=0.05-ctx=1000_128000-multi_passkey10",
+      "full_kv_head_ratio": 0.5,
+      "sparsification_seed": 42,
+      "checkpoint_match": "source_model_name",
+      "weight_revision": null
+    },
+    "llama2_7b_32k": {
+      "source_model_name": "Llama-2-7B-32K-Instruct",
+      "relative_path": "attn_patterns/Llama-2-7B-32K-Instruct/lr=0.02-reg=0.05-ctx=1000_32000-multi_passkey10",
+      "full_kv_head_ratio": 0.25,
+      "sparsification_seed": 42,
+      "checkpoint_match": "source_model_name",
+      "weight_revision": null
+    }
+  },
+  "compatibility_patterns": {
+    "qwen25_7b_128k": {
+      "status": "trained",
+      "classification": "qwen_adapter_search",
+      "relative_path": "patterns/qwen25_7b_128k/native_sparsity_0.5_deploy64",
+      "full_kv_head_ratio": 0.5,
+      "sparsification_seed": 42,
+      "checkpoint_match": "Qwen2.5-7B-Instruct",
+      "search_data": "reconstructed BookSum"
+    }
+  }
+}

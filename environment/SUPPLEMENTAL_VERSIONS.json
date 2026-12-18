@@ -1,0 +1,77 @@
+{
+  "environments": {
+    "dkv": {
+      "python": "3.12.13",
+      "cuda": "13.0",
+      "gpu": "NVIDIA A800 80GB PCIe",
+      "packages": {
+        "torch": "2.11.0",
+        "transformers": "4.45.0",
+        "tokenizers": "0.20.1",
+        "flash-attn": "2.8.3+cu.13.0.torch.2.11",
+        "numpy": "2.5.2",
+        "accelerate": "1.14.0",
+        "ninja": "1.11.1.4",
+        "packaging": "25.0",
+        "setuptools": "81.0.0"
+      }
+    },
+    "kvzip": {
+      "python": "3.12.13",
+      "cuda": "13.0",
+      "gpu": "NVIDIA A800 80GB PCIe",
+      "packages": {
+        "torch": "2.11.0",
+        "transformers": "4.51.3",
+        "tokenizers": "0.21.4",
+        "flash-attn": "2.8.3+cu.13.0.torch.2.11",
+        "numpy": "1.26.4",
+        "accelerate": "1.14.0",
+        "ninja": "1.11.1.4",
+        "packaging": "25.0",
+        "setuptools": "69.5.1"
+      }
+    },
+    "duo": {
+      "python": "3.12.13",
+      "cuda": "13.0",
+      "gpu": "NVIDIA A800 80GB PCIe",
+      "packages": {
+        "torch": "2.11.0",
+        "transformers": "4.45.0",
+        "tokenizers": "0.20.1",
+        "flash-attn": "2.8.3+cu.13.0.torch.2.11",
+        "flashinfer-python": "0.3.1",
+        "numpy": "2.5.2",
+        "accelerate": "1.14.0",
+        "ninja": "1.13.2",
+        "packaging": "25.0",
+        "setuptools": "81.0.0"
+      }
+    },
+    "moa": {
+      "python": "3.12.13",
+      "cuda": "13.0",
+      "gpu": "NVIDIA A800 80GB PCIe",
+      "packages": {
+        "torch": "2.11.0",
+        "transformers": "4.45.0",
+        "tokenizers": "0.20.1",
+        "flash-attn": "2.8.3+cu.13.0.torch.2.11",
+        "numpy": "2.5.2",
+        "accelerate": "1.14.0",
+        "ninja": "1.11.1.4",
+        "packaging": "25.0",
+        "setuptools": "81.0.0"
+      },
+      "custom_flashinfer_version": "0.1.5"
+    }
+  },
+  "runtime_torch_version": "2.11.0+cu130",
+  "second_group_driver": "550.54.14",
+  "second_group_cuda_forward_compatibility": {
+    "package": "cuda-compat-13-0",
+    "version": "580.65.06"
+  },
+  "note": "These are supplemental A800 environments; historical versions are recorded separately."
+}

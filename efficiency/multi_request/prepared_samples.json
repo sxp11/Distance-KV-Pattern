@@ -1,0 +1,176 @@
+{
+  "status": "intact_samples_and_formatted_lengths_validated_no_truncation",
+  "selection_rule": "Intact context and at least five questions; both tokenizer lengths within 5% of target. Select the smallest worst relative length error, breaking ties by dataset and line index.",
+  "max_queries": 5,
+  "repetitions": 3,
+  "sample_count_per_length": 1,
+  "max_model_sequence_length": 131072,
+  "truncate_or_pad": false,
+  "samples": [
+    {
+      "target_context_tokens": 26000,
+      "dataset": "scbench_many_shot",
+      "line_index": 18,
+      "id": 18,
+      "query_count": 5,
+      "context_chars": 102086,
+      "context_tokens": {
+        "llama3.1": 25790,
+        "qwen2.5": 25808
+      },
+      "formatted_lengths": {
+        "llama3.1": {
+          "raw_context_tokens": 25790,
+          "context_prefix_tokens": 25820,
+          "first_prompt_total_tokens": 26023,
+          "first_query_tokens": 203,
+          "later_prompt_tokens": [
+            216,
+            219,
+            214,
+            228
+          ],
+          "max_output_tokens_per_query": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "conservative_total_token_bound": 26950
+        },
+        "qwen2.5": {
+          "raw_context_tokens": 25808,
+          "context_prefix_tokens": 25831,
+          "first_prompt_total_tokens": 26035,
+          "first_query_tokens": 204,
+          "later_prompt_tokens": [
+            217,
+            220,
+            215,
+            229
+          ],
+          "max_output_tokens_per_query": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "conservative_total_token_bound": 26966
+        }
+      },
+      "sample_file": "selected_samples/26000_scbench_many_shot_18.json"
+    },
+    {
+      "target_context_tokens": 65536,
+      "dataset": "scbench_repoqa",
+      "line_index": 50,
+      "id": 50,
+      "query_count": 5,
+      "context_chars": 254180,
+      "context_tokens": {
+        "llama3.1": 65536,
+        "qwen2.5": 65607
+      },
+      "formatted_lengths": {
+        "llama3.1": {
+          "raw_context_tokens": 65536,
+          "context_prefix_tokens": 65596,
+          "first_prompt_total_tokens": 65739,
+          "first_query_tokens": 143,
+          "later_prompt_tokens": [
+            281,
+            268,
+            270,
+            221
+          ],
+          "max_output_tokens_per_query": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "conservative_total_token_bound": 71899
+        },
+        "qwen2.5": {
+          "raw_context_tokens": 65607,
+          "context_prefix_tokens": 65660,
+          "first_prompt_total_tokens": 65803,
+          "first_query_tokens": 143,
+          "later_prompt_tokens": [
+            282,
+            268,
+            270,
+            221
+          ],
+          "max_output_tokens_per_query": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "conservative_total_token_bound": 71964
+        }
+      },
+      "sample_file": "selected_samples/65536_scbench_repoqa_50.json"
+    },
+    {
+      "target_context_tokens": 128000,
+      "dataset": "scbench_qa_eng",
+      "line_index": 66,
+      "id": 66,
+      "query_count": 5,
+      "context_chars": 595684,
+      "context_tokens": {
+        "llama3.1": 127832,
+        "qwen2.5": 127877
+      },
+      "formatted_lengths": {
+        "llama3.1": {
+          "raw_context_tokens": 127832,
+          "context_prefix_tokens": 127877,
+          "first_prompt_total_tokens": 127896,
+          "first_query_tokens": 19,
+          "later_prompt_tokens": [
+            42,
+            30,
+            27,
+            29
+          ],
+          "max_output_tokens_per_query": [
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "conservative_total_token_bound": 128224
+        },
+        "qwen2.5": {
+          "raw_context_tokens": 127877,
+          "context_prefix_tokens": 127915,
+          "first_prompt_total_tokens": 127934,
+          "first_query_tokens": 19,
+          "later_prompt_tokens": [
+            42,
+            30,
+            27,
+            29
+          ],
+          "max_output_tokens_per_query": [
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "conservative_total_token_bound": 128262
+        }
+      },
+      "sample_file": "selected_samples/128000_scbench_qa_eng_66.json"
+    }
+  ]
+}

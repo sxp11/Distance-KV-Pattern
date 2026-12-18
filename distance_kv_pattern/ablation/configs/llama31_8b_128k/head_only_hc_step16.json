@@ -1,0 +1,13 @@
+{
+  "base_config": "common.json",
+  "pattern_structure": "head_only",
+  "head_group_size": 4,
+  "gate_forward_mode": "relaxed_hard_concrete",
+  "st_topk_keep_ratios": [],
+  "max_optimizer_steps": 16,
+  "optimizer_steps_this_run": 16,
+  "milestone_steps": [
+    16
+  ],
+  "output_dir": "project/distance_kv_pattern/ablation/artifacts/llama31_8b_128k/head_only/hc_step16"
+}

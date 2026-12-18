@@ -1,11 +1,30 @@
+# Local environments and build products
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.venv/
+*.so
+*.pyd
+*.egg-info/
 build/
 dist/
-*.egg-info/
+.venv/
+.venvs/
+.runtime_configs/
 
-models/*/data/manifests/
-models/*/initialization/artifacts/
-models/*/training/artifacts/
+# Model weights and generated data
+/models/
+/data/longbench_v1/
+/data/scbench/
+/data/kvzip_scbench/
+/data/ruler/
+/data/niah/frozen_v2_multi_needle/
+/distance_kv_pattern/models/*/data/
+/distance_kv_pattern/models/*/initialization/artifacts/
+/distance_kv_pattern/models/*/training/artifacts/
+
+# Generated predictions and local execution records
+/results/
+/benchmark/**/results/
+/benchmark/**/runs/
+
+# Locally extracted efficiency samples and new runs
+/efficiency/multi_request/selected_samples/

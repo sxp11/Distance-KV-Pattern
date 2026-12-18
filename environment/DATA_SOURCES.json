@@ -1,0 +1,9 @@
+{
+  "scbench": {
+    "repository": "https://huggingface.co/datasets/microsoft/SCBench",
+    "historical_dataset_revision": null,
+    "scoring_repository": "https://github.com/microsoft/MInference",
+    "scoring_subdirectory": "scbench",
+    "scoring_commit": "a4eb395f949ea39e871f9bc586d683390692c6be"
+  }
+}

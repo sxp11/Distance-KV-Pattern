@@ -16,4 +16,4 @@ The packed KV update CUDA helper is derived from FFY0/DefensiveKV:
 The original helper is Copyright (c) 2023 66RING and distributed under the
 MIT License. Its license is retained at:
 
-    src/distance_kv_pattern/inference/static_q_head/csrc/LICENSE
+    distance_kv_pattern/src/distance_kv_pattern/inference/static_q_head/csrc/LICENSE

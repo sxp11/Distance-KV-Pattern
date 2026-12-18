@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "model_id": "qwen25_7b_128k",
+  "pattern_dir": "patterns/qwen25_7b_128k/native_sparsity_0.5_deploy64",
+  "upstream_root": "upstream/duo-attention",
+  "upstream_commit": "fe93c314ae87306ef6629dc16713250b4718ffe7",
+  "sparsity": 0.5,
+  "pattern_seed": 42,
+  "input_seed": 42,
+  "prefill_tokens": 131072,
+  "max_new_tokens": 1,
+  "num_logits_to_keep": 1,
+  "search_training_window": {
+    "sink_size": 128,
+    "recent_size": 256
+  },
+  "official_deployment_window": {
+    "sink_size": 64,
+    "recent_size": 256
+  },
+  "dtype": "bfloat16",
+  "attention_backend": "flash_attention_2",
+  "do_sample": false,
+  "output_dir": "artifacts/qwen25_7b_128k/inference_smoke_native_sparsity0p5_deploy64_seq131072_gen1_r1"
+}

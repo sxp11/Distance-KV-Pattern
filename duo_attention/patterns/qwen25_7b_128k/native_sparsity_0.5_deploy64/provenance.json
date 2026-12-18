@@ -1,0 +1,39 @@
+{
+  "classification": "qwen_adapter_search",
+  "compatibility_scope": [
+    "Qwen2.5 adapter",
+    "static YaRN",
+    "reconstructed BookSum input"
+  ],
+  "method_id": "duo_attention",
+  "model_id": "qwen25_7b_128k",
+  "native_setting": {
+    "model_attention_type": "gqa",
+    "official_deployment_window": {
+      "recent_size": 256,
+      "sink_size": 64
+    },
+    "search_training_window": {
+      "recent_size": 256,
+      "sink_size": 128
+    },
+    "seed": 42,
+    "sparsity": 0.5,
+    "upstream_recommended_full_head_ratio": 0.5
+  },
+  "official_dataflow": true,
+  "official_pattern_format": [
+    "full_attention_heads.tsv",
+    "config.json"
+  ],
+  "schema_version": 1,
+  "upstream": {
+    "block_sparse_attention": {
+      "commit": "49d6c39e4dc0303442cda3bb758b3925d4399c49",
+      "path": "duo_attention/dependencies/Block-Sparse-Attention",
+      "repository": "https://github.com/mit-han-lab/Block-Sparse-Attention"
+    },
+    "commit": "fe93c314ae87306ef6629dc16713250b4718ffe7",
+    "repository": "https://github.com/mit-han-lab/duo-attention"
+  }
+}

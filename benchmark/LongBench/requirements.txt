@@ -1,0 +1,8 @@
+# Dataset/scoring dependencies. Install the method-specific PyTorch/Transformers
+# runtime from README.md separately.
+datasets
+tqdm
+rouge
+jieba
+fuzzywuzzy
+einops

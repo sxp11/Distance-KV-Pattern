@@ -1,0 +1,4 @@
+# Missing packages from the official SCBench requirements in the project venv.
+tempdir==0.7.1
+tree-sitter==0.21.3
+tree-sitter-languages==1.10.2

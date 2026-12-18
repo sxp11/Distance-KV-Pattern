@@ -1,0 +1,52 @@
+{
+  "status": "fixed_samples",
+  "selection_rule": "Intact context and at least five questions; both tokenizer lengths within 5% of target. Select the smallest worst relative length error, breaking ties by dataset and line index.",
+  "max_queries": 5,
+  "repetitions": 3,
+  "sample_count_per_length": 1,
+  "max_model_sequence_length": 131072,
+  "truncate_or_pad": false,
+  "samples": [
+    {
+      "target_context_tokens": 26000,
+      "dataset": "scbench_many_shot",
+      "line_index": 18,
+      "id": 18,
+      "query_count": 5,
+      "context_chars": 102086,
+      "context_tokens": {
+        "llama3.1": 25790,
+        "qwen2.5": 25808
+      }
+    },
+    {
+      "target_context_tokens": 65536,
+      "dataset": "scbench_repoqa",
+      "line_index": 50,
+      "id": 50,
+      "query_count": 5,
+      "context_chars": 254180,
+      "context_tokens": {
+        "llama3.1": 65536,
+        "qwen2.5": 65607
+      }
+    },
+    {
+      "target_context_tokens": 128000,
+      "dataset": "scbench_qa_eng",
+      "line_index": 66,
+      "id": 66,
+      "query_count": 5,
+      "context_chars": 595684,
+      "context_tokens": {
+        "llama3.1": 127832,
+        "qwen2.5": 127877
+      }
+    }
+  ],
+  "source": {
+    "repository": "microsoft/SCBench",
+    "files": "data/<task>.jsonl",
+    "selection": "Fixed by context length before timing."
+  }
+}

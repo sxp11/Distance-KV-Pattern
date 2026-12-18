@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "distance-kv-pattern"
+version = "0.1.0"
+description = "Exact-block data generation for distance-aware KV pattern learning"
+requires-python = ">=3.10"
+dependencies = ["transformers==4.45.0", "tokenizers==0.20.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+distance_kv_pattern = [
+  "inference/static_q_head/csrc/*.cu",
+  "inference/static_q_head/csrc/LICENSE",
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+  "src/distance_kv_pattern/core/tests",
+  "src/distance_kv_pattern/training/data_pipeline/tests",
+  "src/distance_kv_pattern/training/retrieval_initialization/tests",
+  "src/distance_kv_pattern/training/pattern_learning/tests",
+  "src/distance_kv_pattern/training/audits/tests",
+  "src/distance_kv_pattern/inference/static_q_head/tests",
+]
+markers = [
+  "integration: requires the local Llama-3.1 tokenizer",
+]

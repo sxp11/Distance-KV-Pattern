@@ -1,0 +1,17 @@
+{
+  "base_config": "common.json",
+  "pattern_structure": "distance_only",
+  "head_group_size": 1,
+  "gate_forward_mode": "st_topk",
+  "st_topk_keep_ratios": [
+    0.3415597235932873
+  ],
+  "max_optimizer_steps": 44,
+  "optimizer_steps_this_run": 28,
+  "continuation_checkpoint": "project/distance_kv_pattern/ablation/artifacts/llama31_8b_128k/distance_only/hc_step16/milestones/step_0016.pt",
+  "continuation_expected_step": 16,
+  "milestone_steps": [
+    44
+  ],
+  "output_dir": "project/distance_kv_pattern/ablation/artifacts/llama31_8b_128k/distance_only/ste_hc_step44"
+}

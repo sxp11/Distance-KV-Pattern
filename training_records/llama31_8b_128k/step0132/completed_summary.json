@@ -1,0 +1,61 @@
+{
+  "record_type": "completion_summary_excerpt",
+  "status": "completed",
+  "completed_optimizer_steps": 132,
+  "world_size": 8,
+  "num_contexts": 1016,
+  "contexts_per_optimizer_step": 1016,
+  "num_queries": 4064,
+  "num_distances": 1013,
+  "coverage_min": 4,
+  "coverage_max": 5,
+  "manifest_group_schedule_policy": "optimizer_step_modulo",
+  "num_manifest_groups": 4,
+  "manifests": [
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q1/round_000.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q3/round_000.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q1/round_000.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q3/round_000.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q1/round_001.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q3/round_001.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q1/round_001.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q3/round_001.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q1/round_002.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q3/round_002.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q1/round_002.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q3/round_002.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q1/round_003.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/num/n4/q3/round_003.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q1/round_003.jsonl",
+    "project/distance_kv_pattern/models/llama31_8b_128k/data/manifests/train/word/n4/q3/round_003.jsonl"
+  ],
+  "gradient_sync": "DistributedDataParallel average",
+  "task_loss_scale": 8,
+  "full_coverage_before_optimizer_step": true,
+  "l0_in_final_synced_backward": true,
+  "continuation": {
+    "source_checkpoint": "project/distance_kv_pattern/models/llama31_8b_128k/training/artifacts/ste_hc_budget20_original_data_step116/milestones/step_0116.pt",
+    "expected_completed_optimizer_steps": 116
+  },
+  "hyperparameters": {
+    "initial_keep_mapping": "logistic",
+    "initial_keep_target_mean": 0.7,
+    "initial_keep_score_slope": 6.0,
+    "learning_rate": 0.01,
+    "l0_lambda": 0.5,
+    "max_optimizer_steps": 132,
+    "l0_start_step": 0,
+    "l0_ramp_steps": 4,
+    "polarization_lambda": 0.0,
+    "polarization_start_step": 0,
+    "polarization_ramp_steps": 0,
+    "gradient_clip_norm": 1.0,
+    "gate_forward_mode": "st_topk",
+    "st_topk_keep_ratios": [
+      0.2
+    ],
+    "st_topk_assignment_policy": "rotating_context_round_robin"
+  },
+  "checkpoint": "project/distance_kv_pattern/models/llama31_8b_128k/training/artifacts/ste_hc_budget20_original_data_step132/latest.pt",
+  "train_log": "project/distance_kv_pattern/models/llama31_8b_128k/training/artifacts/ste_hc_budget20_original_data_step132/train_log.jsonl"
+}
